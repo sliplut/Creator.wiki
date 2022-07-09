@@ -1,0 +1,1 @@
+Você já tentou fazer algo muito louco e que talvez revelasse um mistério? Eu amo fazer isso. Mas é muito importante se fazer no lugar certo. Pode ser em por exemplo um Laboratório, Oficina, Cozinha, Estúdio, confecção. É bacana brincar com coisas que a gente não conhece. Ou apenas brincar com algo difícil. Mas realmente, tem coisas que tem que ser feio no seu devido lugar.
