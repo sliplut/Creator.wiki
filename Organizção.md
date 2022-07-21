@@ -1,0 +1,3 @@
+A melhor coisa que existe é trabalhar com algo organizado. Com tema, com princípio. Com a função exata que cada um está responsável. Com horários. 
+
+Não estou dizendo que não pode ser descontraído, e ter improvisações. Mas minha gente, trabalhar com organização é maravilhoso. A pior coisa que existe é você parar um raciocínio do nada pra fazer algo que não está nos seus planos. Mas uma equipe centralizada, é o paraíso.
